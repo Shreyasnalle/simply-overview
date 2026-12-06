@@ -1,8 +1,12 @@
 # Simply
 
+Ask questions about any YouTube video — right from the tab you're watching it in.
+
 Simply is a browser extension and web app that turns a YouTube video into something you can ask questions. Switching tabs, pasting context into an LLM and then asking is tiring for a long educational video. Simply reads the video while you watch and answers from it, without leaving the tab.
 
-> **This repository is an overview of Simply.** The source code lives in a private repository.
+## 🔒 THE SOURCE CODE IS PRIVATE
+
+**This repository is an overview only. No source code is published here or anywhere else.**
 
 ## Screenshots
 
@@ -49,6 +53,10 @@ simply/
 - **Extension:** JavaScript, HTML, CSS, Manifest V3
 - **Backend:** Python, FastAPI
 - **Database:** Supabase (PostgreSQL)
+
+## 🔒 THE SOURCE CODE IS PRIVATE
+
+**No source code is published in this repository.** This page is an overview only.
 
 ## License
 
