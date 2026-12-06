@@ -40,10 +40,20 @@ Simply is a browser extension and web app that turns a YouTube video into someth
 ```
 simply/
 ├── backend/             Python service
-├── chrome-extension/     Browser extension
-├── frontend/             Website
-└── assets/               Screenshots
+├── chrome-extension/    Browser extension
+├── frontend/            Website
+└── assets/              Screenshots
 ```
+
+## What is published here
+
+| Folder | What you'll find |
+| --- | --- |
+| `frontend/` | The real presentational components of the website: layout frames, animations, shader buttons, backgrounds and design tokens |
+| `backend/` | A generic FastAPI starter. The service itself is private |
+| `chrome-extension/` | A generic Manifest V3 starter. The extension itself is private |
+
+Anything that carries how Simply actually works — the ingestion pipeline, the answering agent, the caption capture and frame gating, the database schema and the API contract — stays private.
 
 ## Tech stack
 
@@ -52,7 +62,7 @@ simply/
 - **Backend:** Python, FastAPI
 - **Database:** Supabase (PostgreSQL)
 
-Each folder holds generic starter files for its part of the stack. They are not the project's code.
+The frontend components are real files from the site. The backend and extension files are generic starters, not the project's code.
 
 ## License
 
