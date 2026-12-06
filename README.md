@@ -81,7 +81,7 @@ simply/
 └── assets/                   Diagrams and screenshots
 ```
 
-Each folder in this repository has a short README describing what lives there in the private project.
+Each main folder in this repository has a short README describing what lives there in the private project.
 
 ## Tech stack
 
