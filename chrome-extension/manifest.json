@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Example Extension",
+  "version": "1.0.0",
+  "description": "A generic Manifest V3 starter.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
