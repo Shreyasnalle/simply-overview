@@ -1,1 +1,1 @@
-# 🔒 THE SOURCE CODE IS PRIVATE
+Source is private.

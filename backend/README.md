@@ -1,5 +1,3 @@
 # backend
 
-Python service (FastAPI).
-
-## 🔒 THE SOURCE CODE IS PRIVATE
+Python service (FastAPI). Source is private.
