@@ -52,6 +52,37 @@ simply/
 - **Backend:** Python, FastAPI
 - **Database:** Supabase (PostgreSQL)
 
+### What that looks like
+
+These are generic, illustrative snippets of each piece of the stack — not excerpts from the actual codebase.
+
+```python
+# backend — FastAPI
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/ping")
+def ping():
+    return {"ok": True}
+```
+
+```tsx
+// frontend — Next.js
+export default function Page() {
+  return <main>Hello from Next.js</main>;
+}
+```
+
+```json
+// chrome-extension — Manifest V3
+{
+  "manifest_version": 3,
+  "name": "Example Extension",
+  "background": { "service_worker": "background.js" }
+}
+```
+
 ## License
 
 All rights reserved. See [LICENSE](LICENSE).
